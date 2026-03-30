@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto:400,700");
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* --- TES STYLES EXISTANTS --- */
+.avatar {
+  .banner {
+  /* On ajoute un voile sombre (rgba) pour que ton texte blanc reste lisible */
+  background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url("../images/background.jpg");
+  color: #FCF9EA;
+  padding: 170px 50px;
+  background-size: cover;
+  background-position: center;
+  text-align: center; /* Pour centrer ton titre et ton bouton */
+}
+ padding:170px 50px;
+ background-size: cover;
+ background-position: center;
+} 
+.btn-orange {
+ background-color: orangered;
+ padding: 15px 20px;
+ border-radius: 4px;
+ color: white;
+ font-weight: bold;
+ font-family: helvetica;
+ border: none;
+ cursor: pointer;
+} 
+
+/* --- LE NOUVEAU STYLE POUR LE QUESTIONNAIRE --- */
+.survey-card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  margin: 40px 0;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: block;
+  font-family: 'Roboto', sans-serif;
+  box-sizing: border-box;
+}

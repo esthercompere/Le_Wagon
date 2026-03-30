@@ -1,0 +1,7 @@
+.banner {
+ background-image: url(../../images/background.jpg);
+ color:#FCF9EA;
+ padding:170px 50px;
+ background-size: cover;
+ background-position: center;
+}

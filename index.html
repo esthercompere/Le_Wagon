@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>COOKING WITH ESTHER</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/style.css">
+ </head>
+ <body>
+
+  <div class="banner">
+   <div class="container">
+    <h1>COOKING WITH ESTHER</h1>
+    <h2>find some nice recipes to start baking</h2>
+    <a href="#" class="btn-orange">Start now</a>
+   </div>
+  </div>
+
+  <div class="container">
+
+   <h2>Choose your recipe</h2>
+
+   <div class="cards">
+    <div class="card">
+     <img src="images/cookies.jpg" alt="Local concerts">
+     <h3>COOKIES</h3>
+    </div>
+    <div class="card">
+     <img src="images/cake.jpg" alt="music apps">
+     <h3>CHOCOLATE CAKE</h3>
+    </div>
+    <div class="card">
+     <img src="images/crepes.jpg" alt="Signing up for our music course">
+     <h3>CREPES</h3>
+    </div>
+   </div>
+
+  </div>
+<div class="container">
+    <div class="survey-card">
+      <h3>Share your thoughts!</h3>
+      
+      <div id="step-email">
+        <p>Please enter your email to access the questions:</p>
+        <input type="email" id="user-email" class="input-field" placeholder="email@example.com">
+        <button onclick="checkEmail()" class="btn-orange">Unlock Survey</button>
+      </div>
+
+      <div id="step-questions" style="display: none;">
+        <p><strong>1. How often do you cook?</strong></p>
+        <select id="q1" class="input-field">
+          <option>Very often</option>
+          <option>When I can</option>
+          <option>Rarely</option>
+          <option>Never</option>
+        </select>
+
+        <p><strong>2. Would you recommend this website?</strong></p>
+        <select id="q2" class="input-field" onchange="checkRecommendation(this.value)">
+          <option value="Absolutely">Absolutely</option>
+          <option value="Maybe">Maybe</option>
+          <option value="No">No</option>
+        </select>
+
+        <div id="why-no" style="display: none;">
+          <p>What should we improve?</p>
+          <textarea id="improvement" class="input-field" rows="3" placeholder="Tell us more..."></textarea>
+        </div>
+
+        <button onclick="finishSurvey()" class="btn-orange" style="margin-top: 10px;">Submit</button>
+      </div>
+
+      <div id="step-thanks" style="display: none;">
+        <h4>Thank you for your feedback! ✨</h4>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function checkEmail() {
+      const email = document.getElementById('user-email').value;
+      if (email.includes('@')) {
+        document.getElementById('step-email').style.display = 'none';
+        document.getElementById('step-questions').style.display = 'block';
+      } else { alert("Please enter a valid email."); }
+    }
+    function checkRecommendation(val) {
+      document.getElementById('why-no').style.display = (val === 'No') ? 'block' : 'none';
+    }
+    function finishSurvey() {
+      document.getElementById('step-questions').style.display = 'none';
+      document.getElementById('step-thanks').style.display = 'block';
+    }
+  </script>
+ </body>
+</html>
